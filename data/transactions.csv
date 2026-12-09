@@ -1,0 +1,1180 @@
+date,merchant,description,category,amount,type
+2025-12-10,Domino's,UPI payment to Domino's,Food Delivery,430.91,Expense
+2025-12-11,BookMyShow,UPI payment to BookMyShow,Entertainment,1723.61,Expense
+2025-12-11,Uber,UPI payment to Uber,Transport,533.84,Expense
+2025-12-12,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1417.38,Expense
+2025-12-12,Swiggy,UPI payment to Swiggy,Food Delivery,267.01,Expense
+2025-12-13,DMart,UPI payment to DMart,Groceries,554.19,Expense
+2025-12-13,Uber,UPI payment to Uber,Transport,116.01,Expense
+2025-12-13,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1592.57,Expense
+2025-12-13,Myntra,UPI payment to Myntra,Shopping,3766.24,Expense
+2025-12-13,Zepto,UPI payment to Zepto,Groceries,1630.74,Expense
+2025-12-14,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,165.44,Expense
+2025-12-14,Domino's,UPI payment to Domino's,Food Delivery,877.43,Expense
+2025-12-14,Uber,UPI payment to Uber,Transport,596.11,Expense
+2025-12-15,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,309.25,Expense
+2025-12-15,Domino's,UPI payment to Domino's,Food Delivery,286.37,Expense
+2025-12-15,Gas Bill,UPI payment to Gas Bill,Bills,886.89,Expense
+2025-12-15,Mobile Recharge,UPI payment to Mobile Recharge,Bills,1273.58,Expense
+2025-12-15,Parking,UPI payment to Parking,Transport,405.35,Expense
+2025-12-16,BookMyShow,UPI payment to BookMyShow,Entertainment,919.51,Expense
+2025-12-16,Electricity Bill,UPI payment to Electricity Bill,Bills,1231.93,Expense
+2025-12-17,Myntra,UPI payment to Myntra,Shopping,3826.38,Expense
+2025-12-17,Domino's,UPI payment to Domino's,Food Delivery,254.62,Expense
+2025-12-17,Domino's,UPI payment to Domino's,Food Delivery,369.11,Expense
+2025-12-17,BookMyShow,UPI payment to BookMyShow,Entertainment,817.86,Expense
+2025-12-18,Ola,UPI payment to Ola,Transport,362.76,Expense
+2025-12-18,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,738.88,Expense
+2025-12-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2025-12-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2025-12-19,Domino's,UPI payment to Domino's,Food Delivery,299.76,Expense
+2025-12-19,Electricity Bill,UPI payment to Electricity Bill,Bills,1945.55,Expense
+2025-12-19,Blinkit,UPI payment to Blinkit,Groceries,1405.21,Expense
+2025-12-19,Broadband,UPI payment to Broadband,Bills,448.64,Expense
+2025-12-19,Zepto,UPI payment to Zepto,Groceries,1434.71,Expense
+2025-12-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2025-12-20,Mobile Recharge,UPI payment to Mobile Recharge,Bills,845.68,Expense
+2025-12-20,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,198.79,Expense
+2025-12-20,Local Kirana,UPI payment to Local Kirana,Groceries,2100.33,Expense
+2025-12-20,BigBasket,UPI payment to BigBasket,Groceries,2132.98,Expense
+2025-12-20,Burger King,UPI payment to Burger King,Food Delivery,756.3,Expense
+2025-12-21,Concert Tickets,UPI payment to Concert Tickets,Entertainment,722.15,Expense
+2025-12-21,Broadband,UPI payment to Broadband,Bills,612.55,Expense
+2025-12-21,Zepto,UPI payment to Zepto,Groceries,1584.25,Expense
+2025-12-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2025-12-22,BookMyShow,UPI payment to BookMyShow,Entertainment,932.24,Expense
+2025-12-23,Concert Tickets,UPI payment to Concert Tickets,Entertainment,439.16,Expense
+2025-12-23,Metro Card,UPI payment to Metro Card,Transport,387.01,Expense
+2025-12-24,Petrol Pump,UPI payment to Petrol Pump,Transport,101.32,Expense
+2025-12-24,Electricity Bill,UPI payment to Electricity Bill,Bills,3209.83,Expense
+2025-12-24,Amazon,UPI payment to Amazon,Shopping,1849.17,Expense
+2025-12-24,IKEA,UPI payment to IKEA,Shopping,4110.12,Expense
+2025-12-25,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,383.78,Expense
+2025-12-25,Zomato,UPI payment to Zomato,Food Delivery,540.05,Expense
+2025-12-25,Gym,UPI payment to Gym,Health,1457.43,Expense
+2025-12-26,Uber,UPI payment to Uber,Transport,194.61,Expense
+2025-12-26,Mobile Recharge,UPI payment to Mobile Recharge,Bills,3402.67,Expense
+2025-12-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2025-12-27,Ola,UPI payment to Ola,Transport,560.58,Expense
+2025-12-27,Zepto,UPI payment to Zepto,Groceries,2082.02,Expense
+2025-12-27,Petrol Pump,UPI payment to Petrol Pump,Transport,634.79,Expense
+2025-12-27,Lab Tests,UPI payment to Lab Tests,Health,1575.17,Expense
+2025-12-27,Blinkit,UPI payment to Blinkit,Groceries,2047.65,Expense
+2025-12-28,Mobile Recharge,UPI payment to Mobile Recharge,Bills,583.18,Expense
+2025-12-28,Zepto,UPI payment to Zepto,Groceries,632.17,Expense
+2025-12-28,Electricity Bill,UPI payment to Electricity Bill,Bills,444.73,Expense
+2025-12-29,Gas Bill,UPI payment to Gas Bill,Bills,1341.06,Expense
+2025-12-29,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,852.45,Expense
+2025-12-29,IKEA,UPI payment to IKEA,Shopping,1919.55,Expense
+2025-12-29,McDonald's,UPI payment to McDonald's,Food Delivery,771.55,Expense
+2025-12-30,Lab Tests,UPI payment to Lab Tests,Health,1020.53,Expense
+2025-12-30,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,685.45,Expense
+2025-12-30,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1091.18,Expense
+2025-12-30,Gym,UPI payment to Gym,Health,524.13,Expense
+2025-12-31,Zepto,UPI payment to Zepto,Groceries,1814.28,Expense
+2025-12-31,BigBasket,UPI payment to BigBasket,Groceries,395.37,Expense
+2025-12-31,McDonald's,UPI payment to McDonald's,Food Delivery,890.17,Expense
+2025-12-31,Zepto,UPI payment to Zepto,Groceries,1755.88,Expense
+2025-12-31,Burger King,UPI payment to Burger King,Food Delivery,299.04,Expense
+2026-01-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-01-01,Zomato,UPI payment to Zomato,Food Delivery,154.14,Expense
+2026-01-01,Electricity Bill,UPI payment to Electricity Bill,Bills,2909.48,Expense
+2026-01-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-01-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-01-02,Flipkart,UPI payment to Flipkart,Shopping,4358.4,Expense
+2026-01-02,Parking,UPI payment to Parking,Transport,531.98,Expense
+2026-01-02,Lab Tests,UPI payment to Lab Tests,Health,1973.92,Expense
+2026-01-03,Concert Tickets,UPI payment to Concert Tickets,Entertainment,364.77,Expense
+2026-01-03,Zomato,UPI payment to Zomato,Food Delivery,418.85,Expense
+2026-01-04,DMart,UPI payment to DMart,Groceries,475.94,Expense
+2026-01-04,Electricity Bill,UPI payment to Electricity Bill,Bills,3061.93,Expense
+2026-01-04,Decathlon,UPI payment to Decathlon,Shopping,3890.47,Expense
+2026-01-05,BookMyShow,UPI payment to BookMyShow,Entertainment,762.89,Expense
+2026-01-05,Zepto,UPI payment to Zepto,Groceries,373.94,Expense
+2026-01-05,Ola,UPI payment to Ola,Transport,272.81,Expense
+2026-01-05,BigBasket,UPI payment to BigBasket,Groceries,884.11,Expense
+2026-01-06,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1672.73,Expense
+2026-01-07,Electricity Bill,UPI payment to Electricity Bill,Bills,2340.18,Expense
+2026-01-07,Pharmacy,UPI payment to Pharmacy,Health,2240.59,Expense
+2026-01-07,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,504.16,Expense
+2026-01-07,Metro Card,UPI payment to Metro Card,Transport,154.15,Expense
+2026-01-07,Pharmacy,UPI payment to Pharmacy,Health,1840.46,Expense
+2026-01-08,DMart,UPI payment to DMart,Groceries,1733.53,Expense
+2026-01-08,Local Kirana,UPI payment to Local Kirana,Groceries,1344.49,Expense
+2026-01-08,Lab Tests,UPI payment to Lab Tests,Health,1973.22,Expense
+2026-01-08,Meesho,UPI payment to Meesho,Shopping,3165.26,Expense
+2026-01-09,Zomato,UPI payment to Zomato,Food Delivery,542.05,Expense
+2026-01-09,Petrol Pump,UPI payment to Petrol Pump,Transport,345.08,Expense
+2026-01-09,Domino's,UPI payment to Domino's,Food Delivery,169.06,Expense
+2026-01-10,Petrol Pump,UPI payment to Petrol Pump,Transport,146.89,Expense
+2026-01-10,McDonald's,UPI payment to McDonald's,Food Delivery,173.57,Expense
+2026-01-10,Swiggy,UPI payment to Swiggy,Food Delivery,627.31,Expense
+2026-01-10,Zomato,UPI payment to Zomato,Food Delivery,385.77,Expense
+2026-01-10,Flipkart,UPI payment to Flipkart,Shopping,3248.0,Expense
+2026-01-11,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,2019.75,Expense
+2026-01-11,Zomato,UPI payment to Zomato,Food Delivery,336.97,Expense
+2026-01-11,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1050.25,Expense
+2026-01-11,Rapido,UPI payment to Rapido,Transport,548.44,Expense
+2026-01-11,Pharmacy,UPI payment to Pharmacy,Health,726.24,Expense
+2026-01-12,DMart,UPI payment to DMart,Groceries,400.11,Expense
+2026-01-12,Burger King,UPI payment to Burger King,Food Delivery,367.31,Expense
+2026-01-12,BigBasket,UPI payment to BigBasket,Groceries,564.38,Expense
+2026-01-13,McDonald's,UPI payment to McDonald's,Food Delivery,847.27,Expense
+2026-01-14,Swiggy,UPI payment to Swiggy,Food Delivery,756.09,Expense
+2026-01-15,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,1656.83,Expense
+2026-01-15,Mobile Recharge,UPI payment to Mobile Recharge,Bills,3088.67,Expense
+2026-01-16,Mobile Recharge,UPI payment to Mobile Recharge,Bills,2871.75,Expense
+2026-01-16,Parking,UPI payment to Parking,Transport,195.67,Expense
+2026-01-16,Parking,UPI payment to Parking,Transport,633.39,Expense
+2026-01-16,Mobile Recharge,UPI payment to Mobile Recharge,Bills,2025.9,Expense
+2026-01-17,Pharmacy,UPI payment to Pharmacy,Health,2057.11,Expense
+2026-01-18,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1638.94,Expense
+2026-01-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-01-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-01-19,Domino's,UPI payment to Domino's,Food Delivery,388.5,Expense
+2026-01-19,Burger King,UPI payment to Burger King,Food Delivery,232.54,Expense
+2026-01-19,Gas Bill,UPI payment to Gas Bill,Bills,1029.39,Expense
+2026-01-19,Uber,UPI payment to Uber,Transport,344.81,Expense
+2026-01-19,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,763.51,Expense
+2026-01-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-01-20,Swiggy,UPI payment to Swiggy,Food Delivery,795.55,Expense
+2026-01-21,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,155.21,Expense
+2026-01-21,Metro Card,UPI payment to Metro Card,Transport,396.66,Expense
+2026-01-21,Uber,UPI payment to Uber,Transport,338.79,Expense
+2026-01-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-01-22,Rapido,UPI payment to Rapido,Transport,217.71,Expense
+2026-01-22,Ola,UPI payment to Ola,Transport,154.32,Expense
+2026-01-23,Blinkit,UPI payment to Blinkit,Groceries,908.35,Expense
+2026-01-24,Decathlon,UPI payment to Decathlon,Shopping,5680.29,Expense
+2026-01-24,McDonald's,UPI payment to McDonald's,Food Delivery,392.4,Expense
+2026-01-25,Pharmacy,UPI payment to Pharmacy,Health,1393.22,Expense
+2026-01-25,Pharmacy,UPI payment to Pharmacy,Health,1816.94,Expense
+2026-01-25,Water Bill,UPI payment to Water Bill,Bills,1463.61,Expense
+2026-01-25,Electricity Bill,UPI payment to Electricity Bill,Bills,3409.7,Expense
+2026-01-26,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1741.79,Expense
+2026-01-26,Water Bill,UPI payment to Water Bill,Bills,1105.7,Expense
+2026-01-26,Local Kirana,UPI payment to Local Kirana,Groceries,1219.63,Expense
+2026-01-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-01-27,Water Bill,UPI payment to Water Bill,Bills,1262.81,Expense
+2026-01-28,Zepto,UPI payment to Zepto,Groceries,805.44,Expense
+2026-01-28,Local Kirana,UPI payment to Local Kirana,Groceries,321.93,Expense
+2026-01-28,Domino's,UPI payment to Domino's,Food Delivery,607.17,Expense
+2026-01-28,Blinkit,UPI payment to Blinkit,Groceries,1230.22,Expense
+2026-01-29,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,350.38,Expense
+2026-01-29,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,793.36,Expense
+2026-01-29,Blinkit,UPI payment to Blinkit,Groceries,2021.12,Expense
+2026-01-30,Domino's,UPI payment to Domino's,Food Delivery,329.67,Expense
+2026-01-30,McDonald's,UPI payment to McDonald's,Food Delivery,258.67,Expense
+2026-01-30,Local Kirana,UPI payment to Local Kirana,Groceries,1204.43,Expense
+2026-01-31,Petrol Pump,UPI payment to Petrol Pump,Transport,691.1,Expense
+2026-01-31,McDonald's,UPI payment to McDonald's,Food Delivery,331.54,Expense
+2026-01-31,Zomato,UPI payment to Zomato,Food Delivery,654.1,Expense
+2026-01-31,BookMyShow,UPI payment to BookMyShow,Entertainment,1430.51,Expense
+2026-02-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-02-01,Decathlon,UPI payment to Decathlon,Shopping,1730.77,Expense
+2026-02-01,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1378.74,Expense
+2026-02-01,Blinkit,UPI payment to Blinkit,Groceries,967.18,Expense
+2026-02-01,Gym,UPI payment to Gym,Health,1654.3,Expense
+2026-02-01,Decathlon,UPI payment to Decathlon,Shopping,3947.77,Expense
+2026-02-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-02-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-02-02,Parking,UPI payment to Parking,Transport,412.18,Expense
+2026-02-02,DMart,UPI payment to DMart,Groceries,426.07,Expense
+2026-02-02,IKEA,UPI payment to IKEA,Shopping,5077.69,Expense
+2026-02-03,Meesho,UPI payment to Meesho,Shopping,2196.37,Expense
+2026-02-03,Flipkart,UPI payment to Flipkart,Shopping,1444.5,Expense
+2026-02-03,Rapido,UPI payment to Rapido,Transport,105.28,Expense
+2026-02-03,Blinkit,UPI payment to Blinkit,Groceries,1402.24,Expense
+2026-02-04,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1571.25,Expense
+2026-02-04,Rapido,UPI payment to Rapido,Transport,90.28,Expense
+2026-02-05,IKEA,UPI payment to IKEA,Shopping,3267.72,Expense
+2026-02-05,Parking,UPI payment to Parking,Transport,220.43,Expense
+2026-02-05,Zomato,UPI payment to Zomato,Food Delivery,633.88,Expense
+2026-02-05,Local Kirana,UPI payment to Local Kirana,Groceries,590.01,Expense
+2026-02-06,Swiggy,UPI payment to Swiggy,Food Delivery,668.2,Expense
+2026-02-06,Flipkart,UPI payment to Flipkart,Shopping,2565.72,Expense
+2026-02-06,Water Bill,UPI payment to Water Bill,Bills,3297.54,Expense
+2026-02-07,Lab Tests,UPI payment to Lab Tests,Health,516.3,Expense
+2026-02-07,Electricity Bill,UPI payment to Electricity Bill,Bills,1391.41,Expense
+2026-02-08,Burger King,UPI payment to Burger King,Food Delivery,235.11,Expense
+2026-02-08,DMart,UPI payment to DMart,Groceries,2053.15,Expense
+2026-02-08,Local Kirana,UPI payment to Local Kirana,Groceries,1960.81,Expense
+2026-02-08,Amazon,UPI payment to Amazon,Shopping,1844.47,Expense
+2026-02-08,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1272.98,Expense
+2026-02-09,Petrol Pump,UPI payment to Petrol Pump,Transport,586.68,Expense
+2026-02-09,Blinkit,UPI payment to Blinkit,Groceries,1332.64,Expense
+2026-02-09,DMart,UPI payment to DMart,Groceries,1282.82,Expense
+2026-02-09,IKEA,UPI payment to IKEA,Shopping,1754.37,Expense
+2026-02-09,Metro Card,UPI payment to Metro Card,Transport,137.72,Expense
+2026-02-10,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1999.57,Expense
+2026-02-10,Zepto,UPI payment to Zepto,Groceries,2005.82,Expense
+2026-02-10,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1231.31,Expense
+2026-02-10,Zepto,UPI payment to Zepto,Groceries,911.11,Expense
+2026-02-10,Mobile Recharge,UPI payment to Mobile Recharge,Bills,1417.47,Expense
+2026-02-11,Ola,UPI payment to Ola,Transport,530.09,Expense
+2026-02-11,Blinkit,UPI payment to Blinkit,Groceries,1999.37,Expense
+2026-02-11,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1624.98,Expense
+2026-02-11,BigBasket,UPI payment to BigBasket,Groceries,1770.76,Expense
+2026-02-11,Electricity Bill,UPI payment to Electricity Bill,Bills,2354.5,Expense
+2026-02-12,Zepto,UPI payment to Zepto,Groceries,414.07,Expense
+2026-02-12,BookMyShow,UPI payment to BookMyShow,Entertainment,500.52,Expense
+2026-02-13,Metro Card,UPI payment to Metro Card,Transport,637.1,Expense
+2026-02-13,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,604.82,Expense
+2026-02-13,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,267.93,Expense
+2026-02-14,Gas Bill,UPI payment to Gas Bill,Bills,624.71,Expense
+2026-02-15,Gym,UPI payment to Gym,Health,1726.05,Expense
+2026-02-16,Parking,UPI payment to Parking,Transport,83.14,Expense
+2026-02-16,Petrol Pump,UPI payment to Petrol Pump,Transport,179.7,Expense
+2026-02-16,Broadband,UPI payment to Broadband,Bills,2055.95,Expense
+2026-02-16,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,668.92,Expense
+2026-02-17,Local Kirana,UPI payment to Local Kirana,Groceries,1521.32,Expense
+2026-02-17,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,597.62,Expense
+2026-02-17,Water Bill,UPI payment to Water Bill,Bills,2578.97,Expense
+2026-02-17,Lab Tests,UPI payment to Lab Tests,Health,745.67,Expense
+2026-02-18,Parking,UPI payment to Parking,Transport,281.75,Expense
+2026-02-18,Burger King,UPI payment to Burger King,Food Delivery,709.87,Expense
+2026-02-18,DMart,UPI payment to DMart,Groceries,1516.78,Expense
+2026-02-18,Domino's,UPI payment to Domino's,Food Delivery,786.92,Expense
+2026-02-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-02-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-02-19,BigBasket,UPI payment to BigBasket,Groceries,1532.35,Expense
+2026-02-19,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1130.88,Expense
+2026-02-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-02-20,Blinkit,UPI payment to Blinkit,Groceries,432.67,Expense
+2026-02-20,Parking,UPI payment to Parking,Transport,307.98,Expense
+2026-02-20,Rapido,UPI payment to Rapido,Transport,244.43,Expense
+2026-02-20,Blinkit,UPI payment to Blinkit,Groceries,725.78,Expense
+2026-02-21,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1758.17,Expense
+2026-02-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-02-22,Flipkart,UPI payment to Flipkart,Shopping,2601.35,Expense
+2026-02-23,Ola,UPI payment to Ola,Transport,633.07,Expense
+2026-02-24,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1228.26,Expense
+2026-02-24,Parking,UPI payment to Parking,Transport,572.78,Expense
+2026-02-24,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1029.09,Expense
+2026-02-25,Rapido,UPI payment to Rapido,Transport,437.68,Expense
+2026-02-26,Local Kirana,UPI payment to Local Kirana,Groceries,1210.41,Expense
+2026-02-26,McDonald's,UPI payment to McDonald's,Food Delivery,296.43,Expense
+2026-02-26,Decathlon,UPI payment to Decathlon,Shopping,4445.73,Expense
+2026-02-26,Local Kirana,UPI payment to Local Kirana,Groceries,797.51,Expense
+2026-02-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-02-27,Gas Bill,UPI payment to Gas Bill,Bills,377.81,Expense
+2026-02-27,Steam,UPI payment to Steam,Entertainment,1250.48,Expense
+2026-02-27,Parking,UPI payment to Parking,Transport,189.81,Expense
+2026-02-27,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,2083.89,Expense
+2026-02-27,Amazon,UPI payment to Amazon,Shopping,5742.0,Expense
+2026-02-28,Domino's,UPI payment to Domino's,Food Delivery,836.15,Expense
+2026-02-28,Meesho,UPI payment to Meesho,Shopping,2472.89,Expense
+2026-02-28,Concert Tickets,UPI payment to Concert Tickets,Entertainment,273.96,Expense
+2026-02-28,McDonald's,UPI payment to McDonald's,Food Delivery,846.24,Expense
+2026-03-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-03-01,Petrol Pump,UPI payment to Petrol Pump,Transport,345.47,Expense
+2026-03-01,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1748.31,Expense
+2026-03-01,Local Kirana,UPI payment to Local Kirana,Groceries,2129.06,Expense
+2026-03-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-03-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-03-02,Electricity Bill,UPI payment to Electricity Bill,Bills,3029.63,Expense
+2026-03-02,DMart,UPI payment to DMart,Groceries,824.18,Expense
+2026-03-02,DMart,UPI payment to DMart,Groceries,1000.94,Expense
+2026-03-03,DMart,UPI payment to DMart,Groceries,1909.72,Expense
+2026-03-03,Water Bill,UPI payment to Water Bill,Bills,1314.15,Expense
+2026-03-03,Rapido,UPI payment to Rapido,Transport,185.09,Expense
+2026-03-03,Steam,UPI payment to Steam,Entertainment,1113.04,Expense
+2026-03-04,Steam,UPI payment to Steam,Entertainment,1701.04,Expense
+2026-03-04,Petrol Pump,UPI payment to Petrol Pump,Transport,511.54,Expense
+2026-03-04,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,1511.14,Expense
+2026-03-04,DMart,UPI payment to DMart,Groceries,439.49,Expense
+2026-03-04,Ola,UPI payment to Ola,Transport,461.3,Expense
+2026-03-05,Blinkit,UPI payment to Blinkit,Groceries,2180.61,Expense
+2026-03-05,Swiggy,UPI payment to Swiggy,Food Delivery,255.06,Expense
+2026-03-05,Zepto,UPI payment to Zepto,Groceries,1260.74,Expense
+2026-03-05,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1960.88,Expense
+2026-03-06,Metro Card,UPI payment to Metro Card,Transport,539.28,Expense
+2026-03-06,Lab Tests,UPI payment to Lab Tests,Health,1803.14,Expense
+2026-03-06,Local Kirana,UPI payment to Local Kirana,Groceries,1619.84,Expense
+2026-03-06,BigBasket,UPI payment to BigBasket,Groceries,951.01,Expense
+2026-03-06,Blinkit,UPI payment to Blinkit,Groceries,822.5,Expense
+2026-03-07,McDonald's,UPI payment to McDonald's,Food Delivery,757.02,Expense
+2026-03-07,Pharmacy,UPI payment to Pharmacy,Health,2063.26,Expense
+2026-03-07,Burger King,UPI payment to Burger King,Food Delivery,800.3,Expense
+2026-03-08,Lab Tests,UPI payment to Lab Tests,Health,2300.45,Expense
+2026-03-08,Uber,UPI payment to Uber,Transport,397.03,Expense
+2026-03-08,Mobile Recharge,UPI payment to Mobile Recharge,Bills,1904.85,Expense
+2026-03-08,Zepto,UPI payment to Zepto,Groceries,1806.68,Expense
+2026-03-08,Local Kirana,UPI payment to Local Kirana,Groceries,1517.43,Expense
+2026-03-09,Zomato,UPI payment to Zomato,Food Delivery,676.48,Expense
+2026-03-09,Parking,UPI payment to Parking,Transport,573.39,Expense
+2026-03-09,Doctor Consultation,UPI payment to Doctor Consultation,Health,2247.01,Expense
+2026-03-10,Metro Card,UPI payment to Metro Card,Transport,289.56,Expense
+2026-03-11,Zomato,UPI payment to Zomato,Food Delivery,431.69,Expense
+2026-03-11,DMart,UPI payment to DMart,Groceries,433.26,Expense
+2026-03-11,Zomato,UPI payment to Zomato,Food Delivery,583.71,Expense
+2026-03-12,Parking,UPI payment to Parking,Transport,102.28,Expense
+2026-03-13,Mobile Recharge,UPI payment to Mobile Recharge,Bills,1789.91,Expense
+2026-03-13,Swiggy,UPI payment to Swiggy,Food Delivery,556.98,Expense
+2026-03-14,Petrol Pump,UPI payment to Petrol Pump,Transport,257.66,Expense
+2026-03-14,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1402.12,Expense
+2026-03-14,DMart,UPI payment to DMart,Groceries,309.48,Expense
+2026-03-14,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,322.83,Expense
+2026-03-15,Uber,UPI payment to Uber,Transport,590.01,Expense
+2026-03-15,Parking,UPI payment to Parking,Transport,303.32,Expense
+2026-03-15,Swiggy,UPI payment to Swiggy,Food Delivery,245.3,Expense
+2026-03-16,Flipkart,UPI payment to Flipkart,Shopping,3324.56,Expense
+2026-03-16,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1751.49,Expense
+2026-03-16,Zomato,UPI payment to Zomato,Food Delivery,311.87,Expense
+2026-03-17,Uber,UPI payment to Uber,Transport,466.19,Expense
+2026-03-17,Local Kirana,UPI payment to Local Kirana,Groceries,416.43,Expense
+2026-03-17,DMart,UPI payment to DMart,Groceries,350.78,Expense
+2026-03-17,Swiggy,UPI payment to Swiggy,Food Delivery,548.52,Expense
+2026-03-17,Lab Tests,UPI payment to Lab Tests,Health,1443.46,Expense
+2026-03-18,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1492.99,Expense
+2026-03-18,Zepto,UPI payment to Zepto,Groceries,1665.88,Expense
+2026-03-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-03-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-03-19,Swiggy,UPI payment to Swiggy,Food Delivery,881.89,Expense
+2026-03-19,Steam,UPI payment to Steam,Entertainment,1050.27,Expense
+2026-03-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-03-20,Decathlon,UPI payment to Decathlon,Shopping,2208.56,Expense
+2026-03-20,BigBasket,UPI payment to BigBasket,Groceries,1800.61,Expense
+2026-03-20,Metro Card,UPI payment to Metro Card,Transport,247.92,Expense
+2026-03-20,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1105.99,Expense
+2026-03-21,Steam,UPI payment to Steam,Entertainment,371.61,Expense
+2026-03-21,Swiggy,UPI payment to Swiggy,Food Delivery,169.01,Expense
+2026-03-21,Lab Tests,UPI payment to Lab Tests,Health,2414.09,Expense
+2026-03-21,Uber,UPI payment to Uber,Transport,598.31,Expense
+2026-03-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-03-22,Ola,UPI payment to Ola,Transport,511.5,Expense
+2026-03-22,Parking,UPI payment to Parking,Transport,333.55,Expense
+2026-03-22,BigBasket,UPI payment to BigBasket,Groceries,587.92,Expense
+2026-03-23,DMart,UPI payment to DMart,Groceries,555.05,Expense
+2026-03-23,Doctor Consultation,UPI payment to Doctor Consultation,Health,775.56,Expense
+2026-03-23,BigBasket,UPI payment to BigBasket,Groceries,1320.99,Expense
+2026-03-23,Blinkit,UPI payment to Blinkit,Groceries,1643.46,Expense
+2026-03-23,Mobile Recharge,UPI payment to Mobile Recharge,Bills,2412.63,Expense
+2026-03-24,DMart,UPI payment to DMart,Groceries,795.87,Expense
+2026-03-24,Gas Bill,UPI payment to Gas Bill,Bills,3355.57,Expense
+2026-03-24,Zomato,UPI payment to Zomato,Food Delivery,703.42,Expense
+2026-03-24,BigBasket,UPI payment to BigBasket,Groceries,1330.99,Expense
+2026-03-25,Electricity Bill,UPI payment to Electricity Bill,Bills,2257.51,Expense
+2026-03-25,IKEA,UPI payment to IKEA,Shopping,2749.76,Expense
+2026-03-25,Uber,UPI payment to Uber,Transport,233.59,Expense
+2026-03-25,Domino's,UPI payment to Domino's,Food Delivery,416.98,Expense
+2026-03-26,Amazon,UPI payment to Amazon,Shopping,4643.94,Expense
+2026-03-26,McDonald's,UPI payment to McDonald's,Food Delivery,160.8,Expense
+2026-03-26,Domino's,UPI payment to Domino's,Food Delivery,237.05,Expense
+2026-03-26,Local Kirana,UPI payment to Local Kirana,Groceries,339.71,Expense
+2026-03-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-03-27,Lab Tests,UPI payment to Lab Tests,Health,293.68,Expense
+2026-03-28,Blinkit,UPI payment to Blinkit,Groceries,1918.15,Expense
+2026-03-28,Uber,UPI payment to Uber,Transport,516.27,Expense
+2026-03-29,Uber,UPI payment to Uber,Transport,373.99,Expense
+2026-03-30,Parking,UPI payment to Parking,Transport,140.66,Expense
+2026-03-30,Local Kirana,UPI payment to Local Kirana,Groceries,1208.65,Expense
+2026-03-31,Pharmacy,UPI payment to Pharmacy,Health,1288.99,Expense
+2026-03-31,Zepto,UPI payment to Zepto,Groceries,587.74,Expense
+2026-03-31,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1096.01,Expense
+2026-03-31,Ola,UPI payment to Ola,Transport,327.07,Expense
+2026-04-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-04-01,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1204.57,Expense
+2026-04-01,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1488.43,Expense
+2026-04-01,Blinkit,UPI payment to Blinkit,Groceries,338.34,Expense
+2026-04-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-04-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-04-02,Gas Bill,UPI payment to Gas Bill,Bills,1498.76,Expense
+2026-04-02,Doctor Consultation,UPI payment to Doctor Consultation,Health,1639.48,Expense
+2026-04-02,Broadband,UPI payment to Broadband,Bills,1910.04,Expense
+2026-04-03,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1920.16,Expense
+2026-04-03,BigBasket,UPI payment to BigBasket,Groceries,1534.45,Expense
+2026-04-03,Water Bill,UPI payment to Water Bill,Bills,821.39,Expense
+2026-04-04,Broadband,UPI payment to Broadband,Bills,525.82,Expense
+2026-04-04,Burger King,UPI payment to Burger King,Food Delivery,631.81,Expense
+2026-04-05,Local Kirana,UPI payment to Local Kirana,Groceries,301.7,Expense
+2026-04-05,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1157.95,Expense
+2026-04-05,Uber,UPI payment to Uber,Transport,662.94,Expense
+2026-04-05,McDonald's,UPI payment to McDonald's,Food Delivery,581.61,Expense
+2026-04-06,Broadband,UPI payment to Broadband,Bills,1542.14,Expense
+2026-04-07,Swiggy,UPI payment to Swiggy,Food Delivery,632.47,Expense
+2026-04-07,Local Kirana,UPI payment to Local Kirana,Groceries,1143.59,Expense
+2026-04-07,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,1454.92,Expense
+2026-04-07,Rapido,UPI payment to Rapido,Transport,663.71,Expense
+2026-04-08,Myntra,UPI payment to Myntra,Shopping,2562.17,Expense
+2026-04-08,Gas Bill,UPI payment to Gas Bill,Bills,3375.81,Expense
+2026-04-08,BigBasket,UPI payment to BigBasket,Groceries,2015.43,Expense
+2026-04-08,Meesho,UPI payment to Meesho,Shopping,1496.43,Expense
+2026-04-09,Ola,UPI payment to Ola,Transport,123.0,Expense
+2026-04-10,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,431.79,Expense
+2026-04-10,Blinkit,UPI payment to Blinkit,Groceries,285.53,Expense
+2026-04-10,BookMyShow,UPI payment to BookMyShow,Entertainment,396.39,Expense
+2026-04-11,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,1770.92,Expense
+2026-04-11,Blinkit,UPI payment to Blinkit,Groceries,388.82,Expense
+2026-04-11,BigBasket,UPI payment to BigBasket,Groceries,872.0,Expense
+2026-04-12,Petrol Pump,UPI payment to Petrol Pump,Transport,603.82,Expense
+2026-04-12,Flipkart,UPI payment to Flipkart,Shopping,530.32,Expense
+2026-04-13,Metro Card,UPI payment to Metro Card,Transport,584.97,Expense
+2026-04-14,Petrol Pump,UPI payment to Petrol Pump,Transport,254.75,Expense
+2026-04-14,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,238.62,Expense
+2026-04-15,Blinkit,UPI payment to Blinkit,Groceries,1608.64,Expense
+2026-04-15,Broadband,UPI payment to Broadband,Bills,2312.62,Expense
+2026-04-15,Lab Tests,UPI payment to Lab Tests,Health,2218.19,Expense
+2026-04-15,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,701.3,Expense
+2026-04-16,DMart,UPI payment to DMart,Groceries,1816.79,Expense
+2026-04-16,Meesho,UPI payment to Meesho,Shopping,1979.39,Expense
+2026-04-16,Water Bill,UPI payment to Water Bill,Bills,867.81,Expense
+2026-04-16,Doctor Consultation,UPI payment to Doctor Consultation,Health,1926.41,Expense
+2026-04-16,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,755.13,Expense
+2026-04-17,Local Kirana,UPI payment to Local Kirana,Groceries,2181.49,Expense
+2026-04-17,Local Kirana,UPI payment to Local Kirana,Groceries,1054.6,Expense
+2026-04-17,Blinkit,UPI payment to Blinkit,Groceries,975.44,Expense
+2026-04-17,Parking,UPI payment to Parking,Transport,561.38,Expense
+2026-04-17,BookMyShow,UPI payment to BookMyShow,Entertainment,778.25,Expense
+2026-04-18,Mobile Recharge,UPI payment to Mobile Recharge,Bills,3278.42,Expense
+2026-04-18,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1580.54,Expense
+2026-04-18,Rapido,UPI payment to Rapido,Transport,345.98,Expense
+2026-04-18,Swiggy,UPI payment to Swiggy,Food Delivery,713.15,Expense
+2026-04-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-04-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-04-19,Decathlon,UPI payment to Decathlon,Shopping,4625.44,Expense
+2026-04-19,Myntra,UPI payment to Myntra,Shopping,977.49,Expense
+2026-04-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-04-20,Parking,UPI payment to Parking,Transport,639.58,Expense
+2026-04-21,DMart,UPI payment to DMart,Groceries,1235.24,Expense
+2026-04-21,Swiggy,UPI payment to Swiggy,Food Delivery,769.84,Expense
+2026-04-21,Steam,UPI payment to Steam,Entertainment,746.08,Expense
+2026-04-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-04-22,Mobile Recharge,UPI payment to Mobile Recharge,Bills,3165.67,Expense
+2026-04-22,Doctor Consultation,UPI payment to Doctor Consultation,Health,1095.16,Expense
+2026-04-22,Gym,UPI payment to Gym,Health,224.93,Expense
+2026-04-23,Broadband,UPI payment to Broadband,Bills,3197.22,Expense
+2026-04-23,Pharmacy,UPI payment to Pharmacy,Health,409.96,Expense
+2026-04-23,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,744.94,Expense
+2026-04-24,Lab Tests,UPI payment to Lab Tests,Health,2385.14,Expense
+2026-04-24,DMart,UPI payment to DMart,Groceries,2103.68,Expense
+2026-04-24,McDonald's,UPI payment to McDonald's,Food Delivery,580.08,Expense
+2026-04-24,Domino's,UPI payment to Domino's,Food Delivery,623.88,Expense
+2026-04-25,Parking,UPI payment to Parking,Transport,358.04,Expense
+2026-04-25,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,874.38,Expense
+2026-04-25,Meesho,UPI payment to Meesho,Shopping,2240.52,Expense
+2026-04-26,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1561.41,Expense
+2026-04-26,Blinkit,UPI payment to Blinkit,Groceries,1717.13,Expense
+2026-04-26,Meesho,UPI payment to Meesho,Shopping,4832.84,Expense
+2026-04-26,Gym,UPI payment to Gym,Health,2016.12,Expense
+2026-04-26,Amazon,UPI payment to Amazon,Shopping,910.75,Expense
+2026-04-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-04-27,DMart,UPI payment to DMart,Groceries,1214.12,Expense
+2026-04-28,Water Bill,UPI payment to Water Bill,Bills,484.19,Expense
+2026-04-28,BigBasket,UPI payment to BigBasket,Groceries,1321.58,Expense
+2026-04-29,Local Kirana,UPI payment to Local Kirana,Groceries,1110.98,Expense
+2026-04-29,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1625.94,Expense
+2026-04-29,Meesho,UPI payment to Meesho,Shopping,2365.12,Expense
+2026-04-29,Rapido,UPI payment to Rapido,Transport,152.58,Expense
+2026-04-29,Domino's,UPI payment to Domino's,Food Delivery,257.24,Expense
+2026-04-30,Gym,UPI payment to Gym,Health,1951.47,Expense
+2026-04-30,Burger King,UPI payment to Burger King,Food Delivery,613.66,Expense
+2026-04-30,Local Kirana,UPI payment to Local Kirana,Groceries,447.19,Expense
+2026-04-30,DMart,UPI payment to DMart,Groceries,414.01,Expense
+2026-05-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-05-01,Doctor Consultation,UPI payment to Doctor Consultation,Health,1812.23,Expense
+2026-05-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-05-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-05-02,IKEA,UPI payment to IKEA,Shopping,807.47,Expense
+2026-05-02,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,2090.28,Expense
+2026-05-03,Lab Tests,UPI payment to Lab Tests,Health,1824.36,Expense
+2026-05-03,McDonald's,UPI payment to McDonald's,Food Delivery,211.01,Expense
+2026-05-04,Water Bill,UPI payment to Water Bill,Bills,571.48,Expense
+2026-05-04,Zepto,UPI payment to Zepto,Groceries,2173.95,Expense
+2026-05-05,Swiggy,UPI payment to Swiggy,Food Delivery,430.7,Expense
+2026-05-05,Lab Tests,UPI payment to Lab Tests,Health,1052.48,Expense
+2026-05-05,Zepto,UPI payment to Zepto,Groceries,1834.96,Expense
+2026-05-05,Zomato,UPI payment to Zomato,Food Delivery,860.44,Expense
+2026-05-05,Domino's,UPI payment to Domino's,Food Delivery,889.5,Expense
+2026-05-06,Uber,UPI payment to Uber,Transport,547.09,Expense
+2026-05-06,Zomato,UPI payment to Zomato,Food Delivery,432.19,Expense
+2026-05-07,Parking,UPI payment to Parking,Transport,131.77,Expense
+2026-05-07,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,732.86,Expense
+2026-05-07,BookMyShow,UPI payment to BookMyShow,Entertainment,1115.53,Expense
+2026-05-07,Zepto,UPI payment to Zepto,Groceries,1077.23,Expense
+2026-05-08,Steam,UPI payment to Steam,Entertainment,1654.85,Expense
+2026-05-09,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,233.4,Expense
+2026-05-10,Meesho,UPI payment to Meesho,Shopping,3158.7,Expense
+2026-05-10,Concert Tickets,UPI payment to Concert Tickets,Entertainment,267.6,Expense
+2026-05-10,Zomato,UPI payment to Zomato,Food Delivery,501.5,Expense
+2026-05-10,Zepto,UPI payment to Zepto,Groceries,359.79,Expense
+2026-05-11,IKEA,UPI payment to IKEA,Shopping,1065.38,Expense
+2026-05-11,Rapido,UPI payment to Rapido,Transport,152.87,Expense
+2026-05-11,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1515.96,Expense
+2026-05-12,Metro Card,UPI payment to Metro Card,Transport,542.55,Expense
+2026-05-12,Burger King,UPI payment to Burger King,Food Delivery,587.53,Expense
+2026-05-12,Burger King,UPI payment to Burger King,Food Delivery,871.63,Expense
+2026-05-12,IKEA,UPI payment to IKEA,Shopping,2499.28,Expense
+2026-05-13,Zepto,UPI payment to Zepto,Groceries,807.14,Expense
+2026-05-13,DMart,UPI payment to DMart,Groceries,1943.77,Expense
+2026-05-14,BigBasket,UPI payment to BigBasket,Groceries,686.01,Expense
+2026-05-15,Doctor Consultation,UPI payment to Doctor Consultation,Health,2415.41,Expense
+2026-05-15,Zomato,UPI payment to Zomato,Food Delivery,159.12,Expense
+2026-05-15,Zomato,UPI payment to Zomato,Food Delivery,877.41,Expense
+2026-05-16,Gas Bill,UPI payment to Gas Bill,Bills,438.11,Expense
+2026-05-16,McDonald's,UPI payment to McDonald's,Food Delivery,818.36,Expense
+2026-05-16,Parking,UPI payment to Parking,Transport,407.17,Expense
+2026-05-17,Broadband,UPI payment to Broadband,Bills,3477.49,Expense
+2026-05-17,Electricity Bill,UPI payment to Electricity Bill,Bills,536.15,Expense
+2026-05-17,Lab Tests,UPI payment to Lab Tests,Health,1473.86,Expense
+2026-05-18,Ola,UPI payment to Ola,Transport,680.97,Expense
+2026-05-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-05-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-05-19,Blinkit,UPI payment to Blinkit,Groceries,1270.04,Expense
+2026-05-19,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1477.33,Expense
+2026-05-19,BigBasket,UPI payment to BigBasket,Groceries,1606.71,Expense
+2026-05-19,Metro Card,UPI payment to Metro Card,Transport,361.82,Expense
+2026-05-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-05-20,Parking,UPI payment to Parking,Transport,469.09,Expense
+2026-05-20,Petrol Pump,UPI payment to Petrol Pump,Transport,442.27,Expense
+2026-05-20,Gym,UPI payment to Gym,Health,2272.66,Expense
+2026-05-20,Domino's,UPI payment to Domino's,Food Delivery,184.08,Expense
+2026-05-20,Steam,UPI payment to Steam,Entertainment,685.49,Expense
+2026-05-21,Swiggy,UPI payment to Swiggy,Food Delivery,862.81,Expense
+2026-05-21,Metro Card,UPI payment to Metro Card,Transport,631.96,Expense
+2026-05-21,Burger King,UPI payment to Burger King,Food Delivery,491.74,Expense
+2026-05-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-05-22,McDonald's,UPI payment to McDonald's,Food Delivery,615.1,Expense
+2026-05-23,Zepto,UPI payment to Zepto,Groceries,790.89,Expense
+2026-05-23,Local Kirana,UPI payment to Local Kirana,Groceries,616.84,Expense
+2026-05-23,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1154.21,Expense
+2026-05-23,Uber,UPI payment to Uber,Transport,299.08,Expense
+2026-05-24,Zomato,UPI payment to Zomato,Food Delivery,587.74,Expense
+2026-05-24,Local Kirana,UPI payment to Local Kirana,Groceries,401.58,Expense
+2026-05-24,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,2150.07,Expense
+2026-05-24,BigBasket,UPI payment to BigBasket,Groceries,2173.11,Expense
+2026-05-24,McDonald's,UPI payment to McDonald's,Food Delivery,673.62,Expense
+2026-05-25,Burger King,UPI payment to Burger King,Food Delivery,552.07,Expense
+2026-05-25,Meesho,UPI payment to Meesho,Shopping,2133.35,Expense
+2026-05-25,Rapido,UPI payment to Rapido,Transport,584.55,Expense
+2026-05-25,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,663.55,Expense
+2026-05-26,Domino's,UPI payment to Domino's,Food Delivery,271.96,Expense
+2026-05-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-05-27,Steam,UPI payment to Steam,Entertainment,1661.94,Expense
+2026-05-27,Blinkit,UPI payment to Blinkit,Groceries,1853.95,Expense
+2026-05-28,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,862.35,Expense
+2026-05-28,Ola,UPI payment to Ola,Transport,529.95,Expense
+2026-05-28,Parking,UPI payment to Parking,Transport,460.32,Expense
+2026-05-28,Electricity Bill,UPI payment to Electricity Bill,Bills,1638.38,Expense
+2026-05-29,DMart,UPI payment to DMart,Groceries,2068.82,Expense
+2026-05-30,Petrol Pump,UPI payment to Petrol Pump,Transport,616.96,Expense
+2026-05-30,Local Kirana,UPI payment to Local Kirana,Groceries,338.18,Expense
+2026-05-30,Blinkit,UPI payment to Blinkit,Groceries,301.42,Expense
+2026-05-31,McDonald's,UPI payment to McDonald's,Food Delivery,432.35,Expense
+2026-05-31,Parking,UPI payment to Parking,Transport,582.54,Expense
+2026-05-31,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,2470.74,Expense
+2026-06-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-06-01,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,543.31,Expense
+2026-06-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-06-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-06-02,BigBasket,UPI payment to BigBasket,Groceries,1408.55,Expense
+2026-06-03,Zepto,UPI payment to Zepto,Groceries,992.74,Expense
+2026-06-03,Burger King,UPI payment to Burger King,Food Delivery,877.44,Expense
+2026-06-04,Domino's,UPI payment to Domino's,Food Delivery,781.59,Expense
+2026-06-04,Local Kirana,UPI payment to Local Kirana,Groceries,1884.74,Expense
+2026-06-04,Water Bill,UPI payment to Water Bill,Bills,1799.82,Expense
+2026-06-04,Domino's,UPI payment to Domino's,Food Delivery,461.11,Expense
+2026-06-04,McDonald's,UPI payment to McDonald's,Food Delivery,355.06,Expense
+2026-06-05,Burger King,UPI payment to Burger King,Food Delivery,192.28,Expense
+2026-06-06,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1590.32,Expense
+2026-06-06,IKEA,UPI payment to IKEA,Shopping,4952.25,Expense
+2026-06-06,IKEA,UPI payment to IKEA,Shopping,5998.42,Expense
+2026-06-06,Local Kirana,UPI payment to Local Kirana,Groceries,2193.44,Expense
+2026-06-06,DMart,UPI payment to DMart,Groceries,1333.09,Expense
+2026-06-07,Myntra,UPI payment to Myntra,Shopping,4706.33,Expense
+2026-06-07,Rapido,UPI payment to Rapido,Transport,665.75,Expense
+2026-06-07,Rapido,UPI payment to Rapido,Transport,606.78,Expense
+2026-06-07,Uber,UPI payment to Uber,Transport,233.36,Expense
+2026-06-08,Zomato,UPI payment to Zomato,Food Delivery,487.91,Expense
+2026-06-08,Petrol Pump,UPI payment to Petrol Pump,Transport,160.08,Expense
+2026-06-08,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,2110.4,Expense
+2026-06-09,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1432.04,Expense
+2026-06-10,Petrol Pump,UPI payment to Petrol Pump,Transport,221.76,Expense
+2026-06-10,Zomato,UPI payment to Zomato,Food Delivery,653.78,Expense
+2026-06-10,BigBasket,UPI payment to BigBasket,Groceries,1455.35,Expense
+2026-06-11,Ola,UPI payment to Ola,Transport,302.06,Expense
+2026-06-12,Lab Tests,UPI payment to Lab Tests,Health,461.18,Expense
+2026-06-12,Ola,UPI payment to Ola,Transport,496.38,Expense
+2026-06-12,BigBasket,UPI payment to BigBasket,Groceries,1264.6,Expense
+2026-06-12,BigBasket,UPI payment to BigBasket,Groceries,1756.02,Expense
+2026-06-13,Steam,UPI payment to Steam,Entertainment,1056.25,Expense
+2026-06-14,Metro Card,UPI payment to Metro Card,Transport,608.35,Expense
+2026-06-15,Mobile Recharge,UPI payment to Mobile Recharge,Bills,2066.1,Expense
+2026-06-15,Burger King,UPI payment to Burger King,Food Delivery,570.7,Expense
+2026-06-15,Domino's,UPI payment to Domino's,Food Delivery,807.49,Expense
+2026-06-15,Local Kirana,UPI payment to Local Kirana,Groceries,1036.79,Expense
+2026-06-15,Meesho,UPI payment to Meesho,Shopping,1150.49,Expense
+2026-06-16,DMart,UPI payment to DMart,Groceries,306.13,Expense
+2026-06-17,Gas Bill,UPI payment to Gas Bill,Bills,2716.44,Expense
+2026-06-17,Burger King,UPI payment to Burger King,Food Delivery,615.23,Expense
+2026-06-17,BigBasket,UPI payment to BigBasket,Groceries,1622.96,Expense
+2026-06-18,Swiggy,UPI payment to Swiggy,Food Delivery,309.72,Expense
+2026-06-18,DMart,UPI payment to DMart,Groceries,515.92,Expense
+2026-06-18,Swiggy,UPI payment to Swiggy,Food Delivery,160.91,Expense
+2026-06-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-06-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-06-19,Electricity Bill,UPI payment to Electricity Bill,Bills,1421.88,Expense
+2026-06-19,Petrol Pump,UPI payment to Petrol Pump,Transport,445.75,Expense
+2026-06-19,Gas Bill,UPI payment to Gas Bill,Bills,1555.18,Expense
+2026-06-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-06-20,Gas Bill,UPI payment to Gas Bill,Bills,1699.92,Expense
+2026-06-20,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,828.12,Expense
+2026-06-20,Swiggy,UPI payment to Swiggy,Food Delivery,411.19,Expense
+2026-06-21,Water Bill,UPI payment to Water Bill,Bills,1944.77,Expense
+2026-06-21,BookMyShow,UPI payment to BookMyShow,Entertainment,1464.66,Expense
+2026-06-21,Local Kirana,UPI payment to Local Kirana,Groceries,1023.26,Expense
+2026-06-21,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1214.23,Expense
+2026-06-21,Parking,UPI payment to Parking,Transport,614.67,Expense
+2026-06-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-06-22,Rapido,UPI payment to Rapido,Transport,668.7,Expense
+2026-06-22,Doctor Consultation,UPI payment to Doctor Consultation,Health,538.27,Expense
+2026-06-23,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,2056.85,Expense
+2026-06-23,Doctor Consultation,UPI payment to Doctor Consultation,Health,1331.87,Expense
+2026-06-24,Metro Card,UPI payment to Metro Card,Transport,240.11,Expense
+2026-06-24,Pharmacy,UPI payment to Pharmacy,Health,1256.01,Expense
+2026-06-24,Water Bill,UPI payment to Water Bill,Bills,3436.1,Expense
+2026-06-24,Electricity Bill,UPI payment to Electricity Bill,Bills,1876.38,Expense
+2026-06-25,Uber,UPI payment to Uber,Transport,283.83,Expense
+2026-06-25,BookMyShow,UPI payment to BookMyShow,Entertainment,1231.77,Expense
+2026-06-25,Zepto,UPI payment to Zepto,Groceries,718.28,Expense
+2026-06-26,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,206.9,Expense
+2026-06-26,Swiggy,UPI payment to Swiggy,Food Delivery,246.66,Expense
+2026-06-26,Mobile Recharge,UPI payment to Mobile Recharge,Bills,709.75,Expense
+2026-06-26,Doctor Consultation,UPI payment to Doctor Consultation,Health,549.38,Expense
+2026-06-26,McDonald's,UPI payment to McDonald's,Food Delivery,254.12,Expense
+2026-06-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-06-27,Gym,UPI payment to Gym,Health,1674.01,Expense
+2026-06-27,BigBasket,UPI payment to BigBasket,Groceries,604.67,Expense
+2026-06-27,Gym,UPI payment to Gym,Health,995.03,Expense
+2026-06-27,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1640.02,Expense
+2026-06-28,Flipkart,UPI payment to Flipkart,Shopping,3054.19,Expense
+2026-06-28,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1284.71,Expense
+2026-06-28,Blinkit,UPI payment to Blinkit,Groceries,586.02,Expense
+2026-06-28,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,642.26,Expense
+2026-06-29,Parking,UPI payment to Parking,Transport,105.34,Expense
+2026-06-29,Metro Card,UPI payment to Metro Card,Transport,184.74,Expense
+2026-06-30,Blinkit,UPI payment to Blinkit,Groceries,793.25,Expense
+2026-06-30,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,282.76,Expense
+2026-06-30,IKEA,UPI payment to IKEA,Shopping,896.73,Expense
+2026-07-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-07-01,Broadband,UPI payment to Broadband,Bills,686.03,Expense
+2026-07-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-07-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-07-02,IKEA,UPI payment to IKEA,Shopping,2980.36,Expense
+2026-07-03,Blinkit,UPI payment to Blinkit,Groceries,652.35,Expense
+2026-07-03,Ola,UPI payment to Ola,Transport,305.85,Expense
+2026-07-04,Amazon,UPI payment to Amazon,Shopping,3219.14,Expense
+2026-07-04,Rapido,UPI payment to Rapido,Transport,508.04,Expense
+2026-07-05,Petrol Pump,UPI payment to Petrol Pump,Transport,104.37,Expense
+2026-07-05,Metro Card,UPI payment to Metro Card,Transport,575.63,Expense
+2026-07-05,Electricity Bill,UPI payment to Electricity Bill,Bills,2309.28,Expense
+2026-07-05,Myntra,UPI payment to Myntra,Shopping,857.85,Expense
+2026-07-05,Blinkit,UPI payment to Blinkit,Groceries,1953.48,Expense
+2026-07-06,Local Kirana,UPI payment to Local Kirana,Groceries,2045.7,Expense
+2026-07-07,Steam,UPI payment to Steam,Entertainment,344.67,Expense
+2026-07-08,Parking,UPI payment to Parking,Transport,251.66,Expense
+2026-07-08,Burger King,UPI payment to Burger King,Food Delivery,754.65,Expense
+2026-07-08,Parking,UPI payment to Parking,Transport,543.92,Expense
+2026-07-09,Electricity Bill,UPI payment to Electricity Bill,Bills,890.47,Expense
+2026-07-09,Concert Tickets,UPI payment to Concert Tickets,Entertainment,574.49,Expense
+2026-07-10,Swiggy,UPI payment to Swiggy,Food Delivery,427.85,Expense
+2026-07-10,Mobile Recharge,UPI payment to Mobile Recharge,Bills,1850.47,Expense
+2026-07-11,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1455.6,Expense
+2026-07-11,Uber,UPI payment to Uber,Transport,308.73,Expense
+2026-07-11,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,966.93,Expense
+2026-07-11,Blinkit,UPI payment to Blinkit,Groceries,1707.57,Expense
+2026-07-11,Mobile Recharge,UPI payment to Mobile Recharge,Bills,417.39,Expense
+2026-07-12,DMart,UPI payment to DMart,Groceries,742.25,Expense
+2026-07-12,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1355.69,Expense
+2026-07-12,Zepto,UPI payment to Zepto,Groceries,1995.65,Expense
+2026-07-13,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1247.77,Expense
+2026-07-13,Blinkit,UPI payment to Blinkit,Groceries,1287.62,Expense
+2026-07-13,BookMyShow,UPI payment to BookMyShow,Entertainment,416.12,Expense
+2026-07-13,Zepto,UPI payment to Zepto,Groceries,1122.45,Expense
+2026-07-14,Domino's,UPI payment to Domino's,Food Delivery,549.46,Expense
+2026-07-14,Myntra,UPI payment to Myntra,Shopping,1757.83,Expense
+2026-07-14,Local Kirana,UPI payment to Local Kirana,Groceries,775.02,Expense
+2026-07-15,Blinkit,UPI payment to Blinkit,Groceries,985.7,Expense
+2026-07-15,Steam,UPI payment to Steam,Entertainment,281.11,Expense
+2026-07-15,Metro Card,UPI payment to Metro Card,Transport,279.69,Expense
+2026-07-15,Blinkit,UPI payment to Blinkit,Groceries,662.32,Expense
+2026-07-16,Local Kirana,UPI payment to Local Kirana,Groceries,888.62,Expense
+2026-07-16,Amazon,UPI payment to Amazon,Shopping,1070.67,Expense
+2026-07-16,McDonald's,UPI payment to McDonald's,Food Delivery,817.9,Expense
+2026-07-16,Meesho,UPI payment to Meesho,Shopping,3724.12,Expense
+2026-07-17,Local Kirana,UPI payment to Local Kirana,Groceries,1574.25,Expense
+2026-07-18,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,2015.09,Expense
+2026-07-18,Parking,UPI payment to Parking,Transport,389.03,Expense
+2026-07-18,BigBasket,UPI payment to BigBasket,Groceries,419.49,Expense
+2026-07-18,Blinkit,UPI payment to Blinkit,Groceries,1297.36,Expense
+2026-07-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-07-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-07-19,BigBasket,UPI payment to BigBasket,Groceries,1394.34,Expense
+2026-07-19,Flipkart,UPI payment to Flipkart,Shopping,4574.46,Expense
+2026-07-19,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,1192.82,Expense
+2026-07-19,Concert Tickets,UPI payment to Concert Tickets,Entertainment,447.75,Expense
+2026-07-19,Petrol Pump,UPI payment to Petrol Pump,Transport,255.94,Expense
+2026-07-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-07-20,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,812.78,Expense
+2026-07-20,Gym,UPI payment to Gym,Health,1685.61,Expense
+2026-07-20,Meesho,UPI payment to Meesho,Shopping,3596.36,Expense
+2026-07-21,Broadband,UPI payment to Broadband,Bills,1439.51,Expense
+2026-07-21,Burger King,UPI payment to Burger King,Food Delivery,889.89,Expense
+2026-07-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-07-22,Mobile Recharge,UPI payment to Mobile Recharge,Bills,2238.48,Expense
+2026-07-23,Rapido,UPI payment to Rapido,Transport,227.08,Expense
+2026-07-24,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,407.76,Expense
+2026-07-24,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,486.93,Expense
+2026-07-25,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,631.23,Expense
+2026-07-25,BookMyShow,UPI payment to BookMyShow,Entertainment,499.06,Expense
+2026-07-26,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,613.81,Expense
+2026-07-26,Zomato,UPI payment to Zomato,Food Delivery,363.82,Expense
+2026-07-26,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,280.03,Expense
+2026-07-26,Doctor Consultation,UPI payment to Doctor Consultation,Health,2262.56,Expense
+2026-07-26,Metro Card,UPI payment to Metro Card,Transport,129.74,Expense
+2026-07-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-07-27,Domino's,UPI payment to Domino's,Food Delivery,543.38,Expense
+2026-07-28,Petrol Pump,UPI payment to Petrol Pump,Transport,334.45,Expense
+2026-07-28,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,2165.64,Expense
+2026-07-28,Flipkart,UPI payment to Flipkart,Shopping,1027.42,Expense
+2026-07-28,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,866.68,Expense
+2026-07-29,Gas Bill,UPI payment to Gas Bill,Bills,3402.31,Expense
+2026-07-30,Burger King,UPI payment to Burger King,Food Delivery,799.13,Expense
+2026-07-30,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1843.29,Expense
+2026-07-31,Local Kirana,UPI payment to Local Kirana,Groceries,752.91,Expense
+2026-08-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-08-01,Domino's,UPI payment to Domino's,Food Delivery,278.17,Expense
+2026-08-01,Uber,UPI payment to Uber,Transport,494.56,Expense
+2026-08-01,Ola,UPI payment to Ola,Transport,656.21,Expense
+2026-08-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-08-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-08-02,Burger King,UPI payment to Burger King,Food Delivery,567.57,Expense
+2026-08-02,IKEA,UPI payment to IKEA,Shopping,3601.03,Expense
+2026-08-02,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,795.96,Expense
+2026-08-02,Zomato,UPI payment to Zomato,Food Delivery,727.12,Expense
+2026-08-02,Burger King,UPI payment to Burger King,Food Delivery,290.28,Expense
+2026-08-03,IKEA,UPI payment to IKEA,Shopping,2212.6,Expense
+2026-08-03,Local Kirana,UPI payment to Local Kirana,Groceries,1079.6,Expense
+2026-08-03,Burger King,UPI payment to Burger King,Food Delivery,530.71,Expense
+2026-08-04,Parking,UPI payment to Parking,Transport,230.29,Expense
+2026-08-04,DMart,UPI payment to DMart,Groceries,473.93,Expense
+2026-08-04,Zomato,UPI payment to Zomato,Food Delivery,607.97,Expense
+2026-08-05,Ola,UPI payment to Ola,Transport,258.95,Expense
+2026-08-05,Zepto,UPI payment to Zepto,Groceries,1383.41,Expense
+2026-08-05,Local Kirana,UPI payment to Local Kirana,Groceries,551.01,Expense
+2026-08-05,BigBasket,UPI payment to BigBasket,Groceries,1188.22,Expense
+2026-08-06,BookMyShow,UPI payment to BookMyShow,Entertainment,1075.51,Expense
+2026-08-06,DMart,UPI payment to DMart,Groceries,351.06,Expense
+2026-08-07,Blinkit,UPI payment to Blinkit,Groceries,906.38,Expense
+2026-08-07,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,250.81,Expense
+2026-08-07,Broadband,UPI payment to Broadband,Bills,502.8,Expense
+2026-08-07,Zepto,UPI payment to Zepto,Groceries,2180.42,Expense
+2026-08-08,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,749.65,Expense
+2026-08-08,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1505.31,Expense
+2026-08-08,Doctor Consultation,UPI payment to Doctor Consultation,Health,785.67,Expense
+2026-08-08,Rapido,UPI payment to Rapido,Transport,502.53,Expense
+2026-08-08,Uber,UPI payment to Uber,Transport,551.34,Expense
+2026-08-09,Zepto,UPI payment to Zepto,Groceries,1411.5,Expense
+2026-08-09,Domino's,UPI payment to Domino's,Food Delivery,503.68,Expense
+2026-08-09,Domino's,UPI payment to Domino's,Food Delivery,458.88,Expense
+2026-08-09,Parking,UPI payment to Parking,Transport,296.3,Expense
+2026-08-09,Myntra,UPI payment to Myntra,Shopping,5605.36,Expense
+2026-08-10,BigBasket,UPI payment to BigBasket,Groceries,1869.71,Expense
+2026-08-11,DMart,UPI payment to DMart,Groceries,2131.8,Expense
+2026-08-11,McDonald's,UPI payment to McDonald's,Food Delivery,243.22,Expense
+2026-08-11,McDonald's,UPI payment to McDonald's,Food Delivery,698.15,Expense
+2026-08-11,DMart,UPI payment to DMart,Groceries,2079.76,Expense
+2026-08-12,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,603.4,Expense
+2026-08-12,Amazon,UPI payment to Amazon,Shopping,772.38,Expense
+2026-08-12,Zomato,UPI payment to Zomato,Food Delivery,705.84,Expense
+2026-08-12,BigBasket,UPI payment to BigBasket,Groceries,1370.22,Expense
+2026-08-12,Rapido,UPI payment to Rapido,Transport,601.93,Expense
+2026-08-13,Metro Card,UPI payment to Metro Card,Transport,166.66,Expense
+2026-08-13,Uber,UPI payment to Uber,Transport,573.07,Expense
+2026-08-14,Gas Bill,UPI payment to Gas Bill,Bills,945.21,Expense
+2026-08-14,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,569.13,Expense
+2026-08-14,Water Bill,UPI payment to Water Bill,Bills,825.65,Expense
+2026-08-15,DMart,UPI payment to DMart,Groceries,1838.42,Expense
+2026-08-15,Gym,UPI payment to Gym,Health,1729.95,Expense
+2026-08-15,Petrol Pump,UPI payment to Petrol Pump,Transport,404.3,Expense
+2026-08-15,Gas Bill,UPI payment to Gas Bill,Bills,1448.26,Expense
+2026-08-15,Petrol Pump,UPI payment to Petrol Pump,Transport,623.86,Expense
+2026-08-16,Local Kirana,UPI payment to Local Kirana,Groceries,1015.27,Expense
+2026-08-17,Parking,UPI payment to Parking,Transport,586.29,Expense
+2026-08-17,Electricity Bill,UPI payment to Electricity Bill,Bills,1705.23,Expense
+2026-08-17,Rapido,UPI payment to Rapido,Transport,313.71,Expense
+2026-08-17,Lab Tests,UPI payment to Lab Tests,Health,1264.16,Expense
+2026-08-18,Ola,UPI payment to Ola,Transport,266.85,Expense
+2026-08-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-08-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-08-19,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1408.79,Expense
+2026-08-19,Burger King,UPI payment to Burger King,Food Delivery,527.04,Expense
+2026-08-19,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,702.81,Expense
+2026-08-19,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,2269.02,Expense
+2026-08-19,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,437.92,Expense
+2026-08-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-08-20,Zepto,UPI payment to Zepto,Groceries,1309.93,Expense
+2026-08-20,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,2017.62,Expense
+2026-08-21,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1217.57,Expense
+2026-08-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-08-22,Rapido,UPI payment to Rapido,Transport,152.48,Expense
+2026-08-22,Doctor Consultation,UPI payment to Doctor Consultation,Health,2361.61,Expense
+2026-08-22,Gym,UPI payment to Gym,Health,1643.73,Expense
+2026-08-22,Parking,UPI payment to Parking,Transport,287.64,Expense
+2026-08-23,Ola,UPI payment to Ola,Transport,166.35,Expense
+2026-08-23,Gym,UPI payment to Gym,Health,2026.26,Expense
+2026-08-23,Ola,UPI payment to Ola,Transport,464.45,Expense
+2026-08-24,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1076.86,Expense
+2026-08-24,Meesho,UPI payment to Meesho,Shopping,5405.8,Expense
+2026-08-24,BigBasket,UPI payment to BigBasket,Groceries,1787.76,Expense
+2026-08-25,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,545.77,Expense
+2026-08-25,Meesho,UPI payment to Meesho,Shopping,2145.64,Expense
+2026-08-25,Broadband,UPI payment to Broadband,Bills,1095.17,Expense
+2026-08-26,BigBasket,UPI payment to BigBasket,Groceries,1700.7,Expense
+2026-08-26,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,277.12,Expense
+2026-08-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-08-27,Decathlon,UPI payment to Decathlon,Shopping,3591.38,Expense
+2026-08-27,Ola,UPI payment to Ola,Transport,552.72,Expense
+2026-08-27,Mobile Recharge,UPI payment to Mobile Recharge,Bills,3105.65,Expense
+2026-08-27,Gym,UPI payment to Gym,Health,986.79,Expense
+2026-08-28,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1522.95,Expense
+2026-08-28,Local Kirana,UPI payment to Local Kirana,Groceries,465.73,Expense
+2026-08-28,Pharmacy,UPI payment to Pharmacy,Health,2146.84,Expense
+2026-08-28,Amazon,UPI payment to Amazon,Shopping,1113.94,Expense
+2026-08-28,Domino's,UPI payment to Domino's,Food Delivery,447.97,Expense
+2026-08-29,Flipkart,UPI payment to Flipkart,Shopping,4864.85,Expense
+2026-08-29,Amazon,Unexpected big purchase,Shopping,9049.42,Expense
+2026-08-30,Pharmacy,UPI payment to Pharmacy,Health,727.28,Expense
+2026-08-30,DMart,UPI payment to DMart,Groceries,1658.39,Expense
+2026-08-30,Ola,UPI payment to Ola,Transport,526.42,Expense
+2026-08-30,Steam,UPI payment to Steam,Entertainment,1243.78,Expense
+2026-08-30,Local Kirana,UPI payment to Local Kirana,Groceries,1603.2,Expense
+2026-08-31,Flipkart,UPI payment to Flipkart,Shopping,3439.26,Expense
+2026-09-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-09-01,Pharmacy,UPI payment to Pharmacy,Health,779.14,Expense
+2026-09-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-09-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-09-02,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,995.1,Expense
+2026-09-02,Doctor Consultation,UPI payment to Doctor Consultation,Health,617.67,Expense
+2026-09-03,Gym,UPI payment to Gym,Health,2289.44,Expense
+2026-09-03,Electricity Bill,UPI payment to Electricity Bill,Bills,2166.85,Expense
+2026-09-04,Domino's,UPI payment to Domino's,Food Delivery,450.64,Expense
+2026-09-04,Local Kirana,UPI payment to Local Kirana,Groceries,1150.91,Expense
+2026-09-04,Metro Card,UPI payment to Metro Card,Transport,667.32,Expense
+2026-09-04,Water Bill,UPI payment to Water Bill,Bills,790.72,Expense
+2026-09-04,Broadband,UPI payment to Broadband,Bills,2175.94,Expense
+2026-09-05,Local Kirana,UPI payment to Local Kirana,Groceries,1236.48,Expense
+2026-09-06,BookMyShow,UPI payment to BookMyShow,Entertainment,1197.75,Expense
+2026-09-06,Steam,UPI payment to Steam,Entertainment,278.07,Expense
+2026-09-06,Ola,UPI payment to Ola,Transport,620.72,Expense
+2026-09-07,Gas Bill,UPI payment to Gas Bill,Bills,3282.78,Expense
+2026-09-07,DMart,UPI payment to DMart,Groceries,1352.01,Expense
+2026-09-07,Flipkart,UPI payment to Flipkart,Shopping,4301.24,Expense
+2026-09-07,Doctor Consultation,UPI payment to Doctor Consultation,Health,2321.75,Expense
+2026-09-08,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,680.43,Expense
+2026-09-08,BigBasket,UPI payment to BigBasket,Groceries,547.45,Expense
+2026-09-09,Petrol Pump,UPI payment to Petrol Pump,Transport,437.3,Expense
+2026-09-09,Burger King,UPI payment to Burger King,Food Delivery,605.04,Expense
+2026-09-09,Zepto,UPI payment to Zepto,Groceries,1077.05,Expense
+2026-09-10,Ola,UPI payment to Ola,Transport,536.6,Expense
+2026-09-11,Gym,UPI payment to Gym,Health,2349.04,Expense
+2026-09-11,Decathlon,UPI payment to Decathlon,Shopping,5583.18,Expense
+2026-09-11,Gym,UPI payment to Gym,Health,1236.93,Expense
+2026-09-11,Zepto,UPI payment to Zepto,Groceries,470.81,Expense
+2026-09-11,Swiggy,UPI payment to Swiggy,Food Delivery,888.63,Expense
+2026-09-12,Steam,UPI payment to Steam,Entertainment,1550.29,Expense
+2026-09-12,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,493.09,Expense
+2026-09-12,Lab Tests,UPI payment to Lab Tests,Health,2317.94,Expense
+2026-09-12,Water Bill,UPI payment to Water Bill,Bills,3083.67,Expense
+2026-09-13,Electricity Bill,UPI payment to Electricity Bill,Bills,1960.28,Expense
+2026-09-13,Petrol Pump,UPI payment to Petrol Pump,Transport,446.59,Expense
+2026-09-13,BookMyShow,UPI payment to BookMyShow,Entertainment,868.45,Expense
+2026-09-13,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,325.95,Expense
+2026-09-13,McDonald's,UPI payment to McDonald's,Food Delivery,401.4,Expense
+2026-09-14,Ola,UPI payment to Ola,Transport,577.77,Expense
+2026-09-14,McDonald's,UPI payment to McDonald's,Food Delivery,153.47,Expense
+2026-09-15,Concert Tickets,UPI payment to Concert Tickets,Entertainment,766.92,Expense
+2026-09-15,McDonald's,UPI payment to McDonald's,Food Delivery,448.63,Expense
+2026-09-16,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1297.92,Expense
+2026-09-17,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,839.89,Expense
+2026-09-17,Myntra,UPI payment to Myntra,Shopping,2339.54,Expense
+2026-09-17,Concert Tickets,UPI payment to Concert Tickets,Entertainment,787.78,Expense
+2026-09-17,Blinkit,UPI payment to Blinkit,Groceries,1688.13,Expense
+2026-09-17,BookMyShow,UPI payment to BookMyShow,Entertainment,950.94,Expense
+2026-09-18,BookMyShow,UPI payment to BookMyShow,Entertainment,598.14,Expense
+2026-09-18,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,1240.61,Expense
+2026-09-18,Doctor Consultation,UPI payment to Doctor Consultation,Health,523.97,Expense
+2026-09-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-09-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-09-19,Swiggy,UPI payment to Swiggy,Food Delivery,282.29,Expense
+2026-09-19,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1022.47,Expense
+2026-09-19,DMart,UPI payment to DMart,Groceries,1066.9,Expense
+2026-09-19,DMart,UPI payment to DMart,Groceries,2033.95,Expense
+2026-09-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-09-20,Domino's,UPI payment to Domino's,Food Delivery,421.8,Expense
+2026-09-20,McDonald's,UPI payment to McDonald's,Food Delivery,585.44,Expense
+2026-09-20,Zepto,UPI payment to Zepto,Groceries,1482.92,Expense
+2026-09-20,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,270.3,Expense
+2026-09-20,Electricity Bill,UPI payment to Electricity Bill,Bills,2423.32,Expense
+2026-09-21,IKEA,UPI payment to IKEA,Shopping,1397.0,Expense
+2026-09-21,DMart,UPI payment to DMart,Groceries,2124.09,Expense
+2026-09-21,Water Bill,UPI payment to Water Bill,Bills,775.72,Expense
+2026-09-21,Ola,UPI payment to Ola,Transport,337.07,Expense
+2026-09-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-09-22,Burger King,UPI payment to Burger King,Food Delivery,214.01,Expense
+2026-09-23,Blinkit,UPI payment to Blinkit,Groceries,2193.9,Expense
+2026-09-24,Local Kirana,UPI payment to Local Kirana,Groceries,1229.28,Expense
+2026-09-25,Blinkit,UPI payment to Blinkit,Groceries,1411.0,Expense
+2026-09-26,Uber,UPI payment to Uber,Transport,121.59,Expense
+2026-09-26,Domino's,UPI payment to Domino's,Food Delivery,712.47,Expense
+2026-09-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-09-27,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,659.32,Expense
+2026-09-27,Steam,UPI payment to Steam,Entertainment,1641.98,Expense
+2026-09-27,Zepto,UPI payment to Zepto,Groceries,650.02,Expense
+2026-09-27,Lab Tests,UPI payment to Lab Tests,Health,638.58,Expense
+2026-09-27,BigBasket,UPI payment to BigBasket,Groceries,321.27,Expense
+2026-09-28,Pharmacy,UPI payment to Pharmacy,Health,1285.75,Expense
+2026-09-28,Meesho,UPI payment to Meesho,Shopping,3563.11,Expense
+2026-09-28,Uber,UPI payment to Uber,Transport,120.74,Expense
+2026-09-28,Doctor Consultation,UPI payment to Doctor Consultation,Health,1983.71,Expense
+2026-09-28,Steam,UPI payment to Steam,Entertainment,952.6,Expense
+2026-09-29,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,543.29,Expense
+2026-09-29,McDonald's,UPI payment to McDonald's,Food Delivery,480.57,Expense
+2026-09-29,Ola,UPI payment to Ola,Transport,328.47,Expense
+2026-09-29,Local Kirana,UPI payment to Local Kirana,Groceries,1341.3,Expense
+2026-09-30,Lab Tests,UPI payment to Lab Tests,Health,557.05,Expense
+2026-09-30,DMart,UPI payment to DMart,Groceries,604.76,Expense
+2026-09-30,Ola,UPI payment to Ola,Transport,614.31,Expense
+2026-09-30,BigBasket,UPI payment to BigBasket,Groceries,2094.93,Expense
+2026-10-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-10-01,Gym,UPI payment to Gym,Health,1058.61,Expense
+2026-10-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-10-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-10-02,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,353.06,Expense
+2026-10-02,IKEA,UPI payment to IKEA,Shopping,4006.4,Expense
+2026-10-03,McDonald's,UPI payment to McDonald's,Food Delivery,456.55,Expense
+2026-10-04,Swiggy,UPI payment to Swiggy,Food Delivery,169.04,Expense
+2026-10-04,Mobile Recharge,UPI payment to Mobile Recharge,Bills,799.69,Expense
+2026-10-04,Blinkit,UPI payment to Blinkit,Groceries,1646.15,Expense
+2026-10-04,Swiggy,UPI payment to Swiggy,Food Delivery,644.19,Expense
+2026-10-04,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,262.32,Expense
+2026-10-05,Lab Tests,UPI payment to Lab Tests,Health,710.54,Expense
+2026-10-05,Concert Tickets,UPI payment to Concert Tickets,Entertainment,608.17,Expense
+2026-10-05,Lab Tests,UPI payment to Lab Tests,Health,1745.35,Expense
+2026-10-05,BigBasket,UPI payment to BigBasket,Groceries,288.44,Expense
+2026-10-06,Myntra,UPI payment to Myntra,Shopping,983.01,Expense
+2026-10-06,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1809.84,Expense
+2026-10-06,Broadband,UPI payment to Broadband,Bills,871.34,Expense
+2026-10-06,Burger King,UPI payment to Burger King,Food Delivery,639.56,Expense
+2026-10-06,Rapido,UPI payment to Rapido,Transport,227.67,Expense
+2026-10-07,Blinkit,UPI payment to Blinkit,Groceries,443.91,Expense
+2026-10-07,Ola,UPI payment to Ola,Transport,230.77,Expense
+2026-10-07,BookMyShow,UPI payment to BookMyShow,Entertainment,1369.51,Expense
+2026-10-08,Metro Card,UPI payment to Metro Card,Transport,610.53,Expense
+2026-10-08,Zepto,UPI payment to Zepto,Groceries,1868.93,Expense
+2026-10-08,DMart,UPI payment to DMart,Groceries,1024.51,Expense
+2026-10-08,Ola,UPI payment to Ola,Transport,494.21,Expense
+2026-10-08,Parking,UPI payment to Parking,Transport,207.09,Expense
+2026-10-09,DMart,UPI payment to DMart,Groceries,821.64,Expense
+2026-10-09,Doctor Consultation,UPI payment to Doctor Consultation,Health,2261.57,Expense
+2026-10-09,Parking,UPI payment to Parking,Transport,88.06,Expense
+2026-10-10,McDonald's,UPI payment to McDonald's,Food Delivery,214.13,Expense
+2026-10-10,Petrol Pump,UPI payment to Petrol Pump,Transport,208.89,Expense
+2026-10-11,Uber,UPI payment to Uber,Transport,96.45,Expense
+2026-10-12,Concert Tickets,UPI payment to Concert Tickets,Entertainment,531.22,Expense
+2026-10-13,Swiggy,UPI payment to Swiggy,Food Delivery,587.28,Expense
+2026-10-13,McDonald's,UPI payment to McDonald's,Food Delivery,466.07,Expense
+2026-10-14,Parking,UPI payment to Parking,Transport,633.46,Expense
+2026-10-15,Amazon,UPI payment to Amazon,Shopping,4977.68,Expense
+2026-10-15,McDonald's,UPI payment to McDonald's,Food Delivery,406.36,Expense
+2026-10-15,Blinkit,UPI payment to Blinkit,Groceries,755.88,Expense
+2026-10-15,Rapido,UPI payment to Rapido,Transport,315.41,Expense
+2026-10-16,Burger King,UPI payment to Burger King,Food Delivery,592.72,Expense
+2026-10-16,Flipkart,UPI payment to Flipkart,Shopping,1901.16,Expense
+2026-10-16,Zomato,UPI payment to Zomato,Food Delivery,618.11,Expense
+2026-10-17,McDonald's,UPI payment to McDonald's,Food Delivery,457.06,Expense
+2026-10-17,BigBasket,UPI payment to BigBasket,Groceries,1326.49,Expense
+2026-10-18,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,477.09,Expense
+2026-10-18,Zepto,UPI payment to Zepto,Groceries,824.21,Expense
+2026-10-18,Pharmacy,UPI payment to Pharmacy,Health,2381.44,Expense
+2026-10-18,Blinkit,UPI payment to Blinkit,Groceries,1739.03,Expense
+2026-10-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-10-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-10-19,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,255.08,Expense
+2026-10-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-10-20,Zomato,UPI payment to Zomato,Food Delivery,801.35,Expense
+2026-10-20,BookMyShow,UPI payment to BookMyShow,Entertainment,1005.52,Expense
+2026-10-20,Metro Card,UPI payment to Metro Card,Transport,634.62,Expense
+2026-10-20,Myntra,UPI payment to Myntra,Shopping,4879.19,Expense
+2026-10-21,Electricity Bill,UPI payment to Electricity Bill,Bills,1660.68,Expense
+2026-10-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-10-22,Uber,UPI payment to Uber,Transport,93.93,Expense
+2026-10-22,Gym,UPI payment to Gym,Health,817.96,Expense
+2026-10-22,Gas Bill,UPI payment to Gas Bill,Bills,2033.23,Expense
+2026-10-22,Flipkart,UPI payment to Flipkart,Shopping,3947.48,Expense
+2026-10-22,Gym,UPI payment to Gym,Health,793.14,Expense
+2026-10-23,Parking,UPI payment to Parking,Transport,166.4,Expense
+2026-10-23,Electricity Bill,UPI payment to Electricity Bill,Bills,2971.78,Expense
+2026-10-24,DMart,UPI payment to DMart,Groceries,2169.58,Expense
+2026-10-24,IKEA,UPI payment to IKEA,Shopping,3343.87,Expense
+2026-10-24,Local Kirana,UPI payment to Local Kirana,Groceries,584.77,Expense
+2026-10-24,Burger King,UPI payment to Burger King,Food Delivery,354.23,Expense
+2026-10-24,Steam,UPI payment to Steam,Entertainment,278.51,Expense
+2026-10-25,Blinkit,UPI payment to Blinkit,Groceries,2032.88,Expense
+2026-10-25,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,479.61,Expense
+2026-10-25,Doctor Consultation,UPI payment to Doctor Consultation,Health,1525.99,Expense
+2026-10-25,Gym,UPI payment to Gym,Health,830.33,Expense
+2026-10-26,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1108.98,Expense
+2026-10-26,Rapido,UPI payment to Rapido,Transport,483.88,Expense
+2026-10-26,Metro Card,UPI payment to Metro Card,Transport,594.44,Expense
+2026-10-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-10-27,Amazon,UPI payment to Amazon,Shopping,1555.96,Expense
+2026-10-27,Steam,UPI payment to Steam,Entertainment,267.04,Expense
+2026-10-27,BookMyShow,UPI payment to BookMyShow,Entertainment,462.17,Expense
+2026-10-27,Swiggy,UPI payment to Swiggy,Food Delivery,825.01,Expense
+2026-10-27,Local Kirana,UPI payment to Local Kirana,Groceries,1954.09,Expense
+2026-10-28,Blinkit,UPI payment to Blinkit,Groceries,1414.96,Expense
+2026-10-28,Domino's,UPI payment to Domino's,Food Delivery,600.39,Expense
+2026-10-28,BigBasket,UPI payment to BigBasket,Groceries,1546.82,Expense
+2026-10-28,Zomato,UPI payment to Zomato,Food Delivery,281.53,Expense
+2026-10-29,Petrol Pump,UPI payment to Petrol Pump,Transport,646.94,Expense
+2026-10-29,Blinkit,UPI payment to Blinkit,Groceries,1066.6,Expense
+2026-10-29,McDonald's,UPI payment to McDonald's,Food Delivery,437.35,Expense
+2026-10-29,McDonald's,UPI payment to McDonald's,Food Delivery,539.19,Expense
+2026-10-30,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,185.22,Expense
+2026-10-30,Blinkit,UPI payment to Blinkit,Groceries,574.25,Expense
+2026-10-30,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,1393.95,Expense
+2026-10-30,Ola,UPI payment to Ola,Transport,131.34,Expense
+2026-10-31,Domino's,UPI payment to Domino's,Food Delivery,602.36,Expense
+2026-10-31,Zepto,UPI payment to Zepto,Groceries,728.43,Expense
+2026-11-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-11-01,BigBasket,UPI payment to BigBasket,Groceries,1009.13,Expense
+2026-11-01,Uber,UPI payment to Uber,Transport,258.99,Expense
+2026-11-01,Zepto,UPI payment to Zepto,Groceries,943.56,Expense
+2026-11-01,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1364.52,Expense
+2026-11-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-11-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-11-02,Zepto,UPI payment to Zepto,Groceries,829.39,Expense
+2026-11-02,DMart,UPI payment to DMart,Groceries,1354.49,Expense
+2026-11-03,BigBasket,UPI payment to BigBasket,Groceries,1178.3,Expense
+2026-11-03,DMart,UPI payment to DMart,Groceries,1544.16,Expense
+2026-11-03,Gas Bill,UPI payment to Gas Bill,Bills,3297.86,Expense
+2026-11-03,Domino's,UPI payment to Domino's,Food Delivery,699.43,Expense
+2026-11-03,Parking,UPI payment to Parking,Transport,213.26,Expense
+2026-11-04,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,173.39,Expense
+2026-11-04,Gym,UPI payment to Gym,Health,803.21,Expense
+2026-11-04,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1172.37,Expense
+2026-11-05,BigBasket,UPI payment to BigBasket,Groceries,350.28,Expense
+2026-11-05,Broadband,UPI payment to Broadband,Bills,1888.37,Expense
+2026-11-06,McDonald's,UPI payment to McDonald's,Food Delivery,597.63,Expense
+2026-11-06,McDonald's,UPI payment to McDonald's,Food Delivery,400.68,Expense
+2026-11-06,Burger King,UPI payment to Burger King,Food Delivery,728.18,Expense
+2026-11-06,Parking,UPI payment to Parking,Transport,146.09,Expense
+2026-11-06,Domino's,UPI payment to Domino's,Food Delivery,206.35,Expense
+2026-11-07,Broadband,UPI payment to Broadband,Bills,2630.2,Expense
+2026-11-08,Flipkart,UPI payment to Flipkart,Shopping,3174.75,Expense
+2026-11-08,Zepto,UPI payment to Zepto,Groceries,1592.38,Expense
+2026-11-09,McDonald's,UPI payment to McDonald's,Food Delivery,476.12,Expense
+2026-11-09,Metro Card,UPI payment to Metro Card,Transport,232.77,Expense
+2026-11-09,Parking,UPI payment to Parking,Transport,587.84,Expense
+2026-11-09,Blinkit,UPI payment to Blinkit,Groceries,1808.86,Expense
+2026-11-10,BookMyShow,UPI payment to BookMyShow,Entertainment,1326.78,Expense
+2026-11-10,Swiggy,UPI payment to Swiggy,Food Delivery,354.11,Expense
+2026-11-10,Myntra,UPI payment to Myntra,Shopping,3705.29,Expense
+2026-11-11,Burger King,UPI payment to Burger King,Food Delivery,420.73,Expense
+2026-11-11,Meesho,UPI payment to Meesho,Shopping,912.86,Expense
+2026-11-11,Gym,UPI payment to Gym,Health,2309.82,Expense
+2026-11-11,Doctor Consultation,UPI payment to Doctor Consultation,Health,514.68,Expense
+2026-11-11,Zomato,UPI payment to Zomato,Food Delivery,862.68,Expense
+2026-11-12,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,941.31,Expense
+2026-11-12,DMart,UPI payment to DMart,Groceries,611.01,Expense
+2026-11-12,Parking,UPI payment to Parking,Transport,415.98,Expense
+2026-11-12,Petrol Pump,UPI payment to Petrol Pump,Transport,621.23,Expense
+2026-11-12,Zomato,UPI payment to Zomato,Food Delivery,699.17,Expense
+2026-11-13,Blinkit,UPI payment to Blinkit,Groceries,1822.79,Expense
+2026-11-13,Burger King,UPI payment to Burger King,Food Delivery,644.09,Expense
+2026-11-13,Domino's,UPI payment to Domino's,Food Delivery,669.21,Expense
+2026-11-14,Rapido,UPI payment to Rapido,Transport,606.5,Expense
+2026-11-14,Metro Card,UPI payment to Metro Card,Transport,234.79,Expense
+2026-11-15,BigBasket,UPI payment to BigBasket,Groceries,1204.38,Expense
+2026-11-15,Burger King,UPI payment to Burger King,Food Delivery,315.91,Expense
+2026-11-15,Domino's,UPI payment to Domino's,Food Delivery,890.75,Expense
+2026-11-15,Decathlon,UPI payment to Decathlon,Shopping,5686.73,Expense
+2026-11-16,Petrol Pump,UPI payment to Petrol Pump,Transport,104.44,Expense
+2026-11-16,McDonald's,UPI payment to McDonald's,Food Delivery,679.18,Expense
+2026-11-17,DMart,UPI payment to DMart,Groceries,2054.23,Expense
+2026-11-17,Flipkart,UPI payment to Flipkart,Shopping,1411.22,Expense
+2026-11-17,Meesho,UPI payment to Meesho,Shopping,3580.49,Expense
+2026-11-17,Local Kirana,UPI payment to Local Kirana,Groceries,2035.2,Expense
+2026-11-18,DMart,UPI payment to DMart,Groceries,316.19,Expense
+2026-11-18,Local Kirana,UPI payment to Local Kirana,Groceries,1609.97,Expense
+2026-11-19,ChatGPT Plus,Monthly subscription renewal,Subscriptions,1699.0,Expense
+2026-11-19,Cloud Storage,Monthly subscription renewal,Subscriptions,199.0,Expense
+2026-11-19,BookMyShow,UPI payment to BookMyShow,Entertainment,710.89,Expense
+2026-11-19,Petrol Pump,UPI payment to Petrol Pump,Transport,653.13,Expense
+2026-11-19,Domino's,UPI payment to Domino's,Food Delivery,878.29,Expense
+2026-11-20,Gym Membership,Monthly subscription renewal,Subscriptions,1500.0,Expense
+2026-11-20,DMart,UPI payment to DMart,Groceries,2091.32,Expense
+2026-11-21,Petrol Pump,UPI payment to Petrol Pump,Transport,374.01,Expense
+2026-11-21,Blinkit,UPI payment to Blinkit,Groceries,1930.98,Expense
+2026-11-21,DMart,UPI payment to DMart,Groceries,1896.87,Expense
+2026-11-22,Spotify,Monthly subscription renewal,Subscriptions,119.0,Expense
+2026-11-22,Lab Tests,UPI payment to Lab Tests,Health,933.93,Expense
+2026-11-22,Swiggy,UPI payment to Swiggy,Food Delivery,771.69,Expense
+2026-11-22,Zepto,UPI payment to Zepto,Groceries,322.16,Expense
+2026-11-23,Zepto,UPI payment to Zepto,Groceries,1412.73,Expense
+2026-11-23,Metro Card,UPI payment to Metro Card,Transport,222.61,Expense
+2026-11-24,Zepto,UPI payment to Zepto,Groceries,485.11,Expense
+2026-11-24,Petrol Pump,UPI payment to Petrol Pump,Transport,127.71,Expense
+2026-11-24,Decathlon,UPI payment to Decathlon,Shopping,4299.22,Expense
+2026-11-24,Pharmacy,UPI payment to Pharmacy,Health,981.71,Expense
+2026-11-24,Metro Card,UPI payment to Metro Card,Transport,529.36,Expense
+2026-11-25,DMart,UPI payment to DMart,Groceries,377.44,Expense
+2026-11-25,Rapido,UPI payment to Rapido,Transport,275.48,Expense
+2026-11-26,Pizza Hut,UPI payment to Pizza Hut,Food Delivery,554.62,Expense
+2026-11-26,Lab Tests,UPI payment to Lab Tests,Health,2018.66,Expense
+2026-11-26,Meesho,UPI payment to Meesho,Shopping,2185.01,Expense
+2026-11-26,Meesho,UPI payment to Meesho,Shopping,3904.99,Expense
+2026-11-27,YouTube Premium,Monthly subscription renewal,Subscriptions,129.0,Expense
+2026-11-27,Uber,UPI payment to Uber,Transport,629.31,Expense
+2026-11-27,Ola,UPI payment to Ola,Transport,461.84,Expense
+2026-11-27,BigBasket,UPI payment to BigBasket,Groceries,704.27,Expense
+2026-11-27,BigBasket,UPI payment to BigBasket,Groceries,297.58,Expense
+2026-11-28,Metro Card,UPI payment to Metro Card,Transport,619.46,Expense
+2026-11-28,Uber,UPI payment to Uber,Transport,93.19,Expense
+2026-11-28,Rapido,UPI payment to Rapido,Transport,622.32,Expense
+2026-11-28,Steam,UPI payment to Steam,Entertainment,1069.85,Expense
+2026-11-29,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1705.55,Expense
+2026-11-30,Burger King,UPI payment to Burger King,Food Delivery,749.09,Expense
+2026-11-30,Steam,UPI payment to Steam,Entertainment,1796.8,Expense
+2026-11-30,Electricity Bill,UPI payment to Electricity Bill,Bills,1422.28,Expense
+2026-11-30,BigBasket,UPI payment to BigBasket,Groceries,1746.02,Expense
+2026-12-01,Employer,Monthly salary credited,Salary,60000.0,Income
+2026-12-01,Blinkit,UPI payment to Blinkit,Groceries,1033.77,Expense
+2026-12-02,House Rent,Monthly house rent,Rent,18000.0,Expense
+2026-12-02,Netflix,Monthly subscription renewal,Subscriptions,649.0,Expense
+2026-12-02,Burger King,UPI payment to Burger King,Food Delivery,509.91,Expense
+2026-12-02,Rapido,UPI payment to Rapido,Transport,469.05,Expense
+2026-12-03,Flipkart,UPI payment to Flipkart,Shopping,5292.59,Expense
+2026-12-03,Ola,UPI payment to Ola,Transport,690.13,Expense
+2026-12-03,Electricity Bill,UPI payment to Electricity Bill,Bills,2758.47,Expense
+2026-12-03,Petrol Pump,UPI payment to Petrol Pump,Transport,339.02,Expense
+2026-12-03,Amazon Fresh,UPI payment to Amazon Fresh,Groceries,1071.65,Expense
+2026-12-04,BigBasket,UPI payment to BigBasket,Groceries,1688.29,Expense
+2026-12-04,Lab Tests,UPI payment to Lab Tests,Health,749.19,Expense
+2026-12-04,Apollo Pharmacy,UPI payment to Apollo Pharmacy,Health,454.09,Expense
+2026-12-05,Gym,UPI payment to Gym,Health,1015.63,Expense
+2026-12-05,Water Bill,UPI payment to Water Bill,Bills,1219.16,Expense
+2026-12-05,PVR Cinemas,UPI payment to PVR Cinemas,Entertainment,709.28,Expense
+2026-12-05,Local Kirana,UPI payment to Local Kirana,Groceries,705.54,Expense
+2026-12-06,Concert Tickets,UPI payment to Concert Tickets,Entertainment,315.24,Expense
+2026-12-06,Petrol Pump,UPI payment to Petrol Pump,Transport,91.08,Expense
+2026-12-07,Blinkit,UPI payment to Blinkit,Groceries,2176.06,Expense
+2026-12-07,Amazon,UPI payment to Amazon,Shopping,2795.53,Expense
+2026-12-07,Local Kirana,UPI payment to Local Kirana,Groceries,999.44,Expense
+2026-12-07,BigBasket,UPI payment to BigBasket,Groceries,1575.31,Expense
+2026-12-08,Blinkit,UPI payment to Blinkit,Groceries,675.6,Expense
+2026-12-08,Electricity Bill,UPI payment to Electricity Bill,Bills,3339.88,Expense
+2026-12-08,Concert Tickets,UPI payment to Concert Tickets,Entertainment,1468.83,Expense
+2026-12-08,Decathlon,UPI payment to Decathlon,Shopping,900.7,Expense
+2026-12-09,Concert Tickets,UPI payment to Concert Tickets,Entertainment,897.25,Expense
