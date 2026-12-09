@@ -116,4 +116,4 @@ health_model = RandomForestClassifier(n_estimators=250, random_state=42, n_jobs=
 health_model.fit(X_train, y_train)
 print("Health Accuracy:", round(accuracy_score(y_test, health_model.predict(X_test)), 4))
 joblib.dump(health_model, "models/health_model.pkl")
-print("DONE: All models saved. Run: streamlit run app.py")
+print("DONE: All models saved.")
